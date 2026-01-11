@@ -1,6 +1,9 @@
 # Ambeelight
 A cross-platform ambient lighting solution for Yeelight devices. The program will update Yeelight devices to display the color of your computer's display output creating an amazing atmosphere when watching videos or gaming.
 
+> [!WARNING]
+> The Yeelight I used to test is no in use anymore. For this reason I archived the project.
+
 ## Table of Contents
 - [Platforms](Platforms)
 - [Installation](Installation)
